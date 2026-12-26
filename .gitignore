@@ -1,0 +1,13 @@
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.iml
+# Secrets
+.env
+.env.*
+!.env.example
+# Compiled binary
+clock
+*.o

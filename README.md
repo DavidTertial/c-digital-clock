@@ -6,10 +6,9 @@ A simple terminal-based digital clock written in C that displays the current sys
 
 ## 🎥 Demo
 
-Below is a short demo video showing the clock running in real time and updating every second in the terminal.
+[▶️ Watch the demo video](DEMO_VIDEO_LINK)
 
-📁 Demo location: demo/
-🎬 File format: .mp4 (managed via Git LFS)
+<!-- TODO: upload the demo (YouTube unlisted, or drag a short clip into this README on GitHub) and replace DEMO_VIDEO_LINK -->
 
 ---
 
